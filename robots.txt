@@ -1,0 +1,6 @@
+# bensonjt.github.io: the site lives at /profile/ (GitHub Pages project site).
+# This file exists so crawlers find the sitemap; every page is allowed.
+User-agent: *
+Allow: /
+
+Sitemap: https://bensonjt.github.io/profile/sitemap.xml
